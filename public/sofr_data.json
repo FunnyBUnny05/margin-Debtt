@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T18:48:44.559726Z",
+  "last_updated": "2026-12-07T18:53:08.030856Z",
   "source": "Federal Reserve Bank of New York \u2014 SOFR",
   "source_url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
   "data": [
@@ -19460,6 +19460,51 @@
       "percentile_75": 4.03,
       "percentile_99": 4.08,
       "volume_bn": 3110
+    },
+    {
+      "date": "2026-11-30",
+      "rate": 4.03,
+      "percentile_1": 3.94,
+      "percentile_25": 4.0,
+      "percentile_75": 4.07,
+      "percentile_99": 4.1,
+      "volume_bn": 3445
+    },
+    {
+      "date": "2026-12-01",
+      "rate": 4.02,
+      "percentile_1": 3.93,
+      "percentile_25": 4.0,
+      "percentile_75": 4.07,
+      "percentile_99": 4.09,
+      "volume_bn": 3332
+    },
+    {
+      "date": "2026-12-02",
+      "rate": 3.99,
+      "percentile_1": 3.91,
+      "percentile_25": 3.98,
+      "percentile_75": 4.05,
+      "percentile_99": 4.07,
+      "volume_bn": 3310
+    },
+    {
+      "date": "2026-12-03",
+      "rate": 3.93,
+      "percentile_1": 3.86,
+      "percentile_25": 3.91,
+      "percentile_75": 3.99,
+      "percentile_99": 4.02,
+      "volume_bn": 3298
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 3.91,
+      "percentile_1": 3.87,
+      "percentile_25": 3.88,
+      "percentile_75": 3.95,
+      "percentile_99": 3.98,
+      "volume_bn": 3243
     }
   ]
 }
